@@ -47,3 +47,21 @@ Bridging pure mathematics with cutting-edge AI/ML for space science and educatio
 - Advanced statistical methods for space data
 
 ## Repository Structure
+├── Sensor-Fusion-Projects/
+
+├── Educational-AI-Tools/
+
+├── Astrophysics-Modeling/
+
+├── Mathematical-Optimization/
+
+└── Research-Publications/
+
+## Contact
+
+**Data Scientist & Mathematician**  
+LinkedIn: [linkedin.com/in/derzse](https://linkedin.com/in/derzse)
+
+---
+
+*Where pure mathematics meets artificial intelligence.*
